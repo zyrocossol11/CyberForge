@@ -1,0 +1,6 @@
+{
+  "name": "CyberForge: Zero-to-Root",
+  "description": "A 12-stage browser-based cybersecurity terminal simulator teaching offensive and defensive security inside a fully isolated virtual network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

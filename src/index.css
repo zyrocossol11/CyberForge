@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #090d11;
+  --color-panel: #0e141b;
+  --color-elevated: #131b24;
+  --color-hairline: #1c2733;
+  --color-phosphor: #3ee08b;
+  --color-amber-sig: #f0b14d;
+  --color-info-sig: #56b4e9;
+  --color-danger-sig: #f06464;
+  --color-muted-ink: #7f92a6;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #090d11;
+    color: #d7e2ec;
+    font-family: var(--font-sans);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #253445 #0b1016;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #0b1016;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #253445;
+    border-radius: 4px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: #34485f;
+  }
+}
+
+/* Subtle phosphor scanline texture that preserves text readability */
+.crt-surface {
+  background-color: #080c10;
+  background-image: linear-gradient(
+    rgba(255, 255, 255, 0.015) 50%,
+    rgba(0, 0, 0, 0.14) 50%
+  );
+  background-size: 100% 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
